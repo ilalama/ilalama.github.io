@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ila Lama | Professional Portfolio</title>
+<meta name="description" content="Ila Lama helps people and organizations go from trying new technology to confidently producing with it.">
+<meta property="og:title" content="Ila Lama Professional Portfolio">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf9f7,#1d1019);--ink:light-dark(#2a1724,#f3e9e6);--soft:light-dark(#6b5b65,#c4b0ba);
+--deep:#2b1726;--plum:light-dark(#4f2a46,#e2b3a0);--blush:#e2b3a0;--sagedk:light-dark(#5b6a50,#b4c1a8);
+--panel:light-dark(#ffffff,#26141f);--line:light-dark(#e8e0dc,#3a2533)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:400;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(30px,3.4vw,40px)}h2{font-size:clamp(22px,2.4vw,28px)}h3{font-size:19px}
+p{margin:0 0 1em;max-width:64ch}
+a{color:inherit}
+a.link{color:var(--plum);text-underline-offset:3px}
+img{max-width:100%}
+.band{padding-block:clamp(36px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#f3e9e6}
+header .wrap{display:flex;align-items:center;gap:20px;padding:6px max(5vw,16px);max-width:none}
+.brand{font-family:Spectral,Georgia,serif;font-size:19px;text-decoration:none;white-space:nowrap}
+.brand i{font-style:normal;color:var(--blush);font-size:.8em;margin:0 .15em}
+nav{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav a{flex:none;text-decoration:none;padding:10px 9px;font-size:14px;min-height:44px;display:flex;align-items:center;color:#cdb9c3}
+nav a:hover{color:#fff}
+nav a[aria-current=page]{color:#fff;text-decoration:underline;text-decoration-color:var(--blush);text-underline-offset:6px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blush);outline-offset:2px}
+.page{display:none}.page.on{display:block}
+.dark{background:var(--deep);color:#f3e9e6}
+.dark p{color:#ddcdd5}
+.intro{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.intro h1{max-width:20ch}
+.intro h1 em{font-style:normal;color:var(--blush)}
+.intro .lead{font-size:17px}
+.motto{font-family:Spectral,Georgia,serif;font-style:italic;font-size:20px;color:#f3e9e6;margin-bottom:22px}.motto em{font-style:italic;color:var(--blush)}
+.intro .roles{color:#cdb9c3;font-size:15px;margin-bottom:22px}
+.intro img{width:min(100%,240px);aspect-ratio:1;border-radius:50%;object-fit:cover;justify-self:center}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:6px;background:var(--blush);color:#2a1724;font-weight:500;font-size:15px;text-decoration:none;margin:4px 8px 4px 0}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.lenses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.lenses h3{color:var(--plum)}
+.lenses p{color:var(--soft);font-size:15.5px;margin:0}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line);padding-top:24px;margin-top:8px}
+.facts div{font-size:14.5px;color:var(--soft)}
+.facts b{display:block;font:400 26px/1.2 Spectral,Georgia,serif;color:var(--ink);margin-bottom:2px}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--panel);border-radius:10px;padding:22px;border:1px solid var(--line)}
+.card .tag{font-size:14px;color:var(--sagedk);margin-bottom:6px}
+.card p{font-size:15.5px;margin:0}
+.pagehead{background:var(--deep);color:#f3e9e6;padding-block:clamp(32px,4vw,52px)}
+.pagehead h1{margin-bottom:.2em}
+.pagehead p{color:#ddcdd5;font-size:17px;margin:0}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:18px 0;border-top:1px solid var(--line)}
+.tl li li{display:list-item;border:0;padding:0;margin-bottom:.25em}
+.tl .when{color:var(--sagedk);font-size:14.5px;padding-top:2px}
+.tl h3{margin-bottom:.15em}
+.tl .org{color:var(--soft);margin-bottom:.3em;font-size:15px}
+.tl ul{font-size:15.5px}
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-bottom:8px}
+.phases div{font-size:14.5px;color:var(--soft)}
+.phases div b{display:block;font-family:Spectral,Georgia,serif;font-weight:400;font-size:18px;color:var(--ink)}
+.phases div span{color:var(--sagedk);display:block}
+.branch{list-style:none;padding:0;margin:8px 0 0;border-top:1px solid #4a3043}
+.branch li{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid #4a3043}
+.branch b{font-family:Spectral,Georgia,serif;font-weight:500;font-size:18px;color:var(--blush)}
+.branch span{color:#ddcdd5}
+@media(max-width:700px){.branch li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+.steps li{font-size:15px}
+.steps b{display:block;font-family:Spectral,Georgia,serif;font-weight:400;font-size:18px;margin-bottom:4px;color:var(--blush)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(20px,4vw,48px);padding:28px 0;border-top:1px solid var(--line)}
+.case h2{font-size:clamp(20px,2vw,24px)}
+.case .num{font-size:14px;color:var(--sagedk)}
+.case dl{display:grid;grid-template-columns:100px minmax(0,1fr);gap:8px 16px;margin:0;font-size:15.5px}
+.case dt{color:var(--sagedk)}.case dd{margin:0}
+.ph{display:none}
+.note{font-size:14px;color:var(--soft)}
+.headshot{width:min(100%,260px);aspect-ratio:1;border-radius:50%;object-fit:cover;display:block}
+footer{background:var(--deep);color:#cdb9c3;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
+@media(max-width:860px){.intro,.grid2,.case,.cols3,.lenses{grid-template-columns:minmax(0,1fr)}.intro img{justify-self:start;width:160px;order:-1}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:600px){.case dl{grid-template-columns:minmax(0,1fr)}.case dt{margin-top:6px}}
+.branch-viz{margin:clamp(28px,4vw,44px) 0 0;max-width:980px}
+.branch-viz svg{width:100%;height:auto;display:block}
+.linelist{list-style:none;padding:0;margin:8px 0 28px;border-top:1px solid var(--line)}
+.linelist li{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.linelist b{font-family:Spectral,Georgia,serif;font-weight:500;font-size:18px;color:var(--plum)}
+@media(max-width:700px){.linelist li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+.inpractice{margin-top:clamp(36px,5vw,56px)}
+.inpractice h3{color:#f3e9e6;font-size:21px}
+.breadth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;margin-top:32px;border-top:1px solid var(--line);padding-top:28px}
+.breadth h3{font-size:18px;color:var(--plum);margin-bottom:.3em}
+.breadth p{font-size:16px;color:var(--soft);margin:0}
+@media(max-width:860px){.breadth{grid-template-columns:minmax(0,1fr)}}
+
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:8px}
+.quotes figure{margin:0;border-left:2px solid var(--blush);padding-left:18px}
+.quotes blockquote{margin:0 0 10px;font:400 18px/1.5 Spectral,Georgia,serif;color:var(--ink)}
+.quotes figcaption{font-size:14px;color:var(--sagedk)}
+@media(max-width:860px){.quotes{grid-template-columns:minmax(0,1fr)}}
+
+h1{font-size:clamp(34px,3.8vw,46px)}h2{font-size:clamp(25px,2.7vw,32px)}h3{font-size:21px}
+.card h3,.tl h3,.foldrow h3{font-size:21px}
+
+h2.big{font-size:clamp(30px,3.6vw,42px)}
+h2.big+p,h2.big~p{font-size:18.5px}
+.dark h2.big~p{font-size:18.5px}
+.branch li{padding:18px 0}.branch b{font-size:20px}.branch span{font-size:17px}
+h3.big3{font-size:clamp(24px,2.6vw,30px)!important}
+details.fold>summary{list-style:none;cursor:pointer;position:relative;padding-right:36px}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font:300 24px/1 Karla,system-ui,sans-serif;color:var(--plum)}
+details.fold[open]>summary::after{content:"–"}
+details.fold>summary:focus-visible{outline:2px solid var(--blush);outline-offset:4px}
+.breadth.folds{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.breadth.folds details{border-bottom:1px solid var(--line);padding:6px 0 12px}
+.breadth.folds summary h3{margin:0}
+.breadth.folds details p{margin-top:8px}
+.casefold{border-top:1px solid var(--line)}
+.casefold>summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:4px clamp(20px,4vw,48px);padding:24px 40px 24px 0}
+.casefold>summary .num{grid-column:1;font-size:14px;color:var(--sagedk)}
+.casefold>summary h3{grid-column:1;margin:0}
+.casefold>summary .hl{grid-column:2;grid-row:1/span 2;margin:0;font:400 clamp(19px,1.9vw,22px)/1.35 Spectral,Georgia,serif;color:var(--ink);align-self:center}
+.casefold .case{border-top:0;padding-top:0}
+.tl li.foldrow{display:block;padding:0}
+.foldrow summary{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:18px 40px 18px 0}
+.foldrow summary h3{margin:0 0 .15em}
+.foldrow .org{display:block;color:var(--soft);font-size:15px}
+.foldrow ul{margin:0 0 18px calc(160px + 24px);padding-left:1.1em;font-size:16px}
+.secfold{border-top:1px solid var(--line);margin-top:clamp(28px,4vw,40px);scroll-margin-top:80px}
+.secfold>summary{padding:18px 40px 18px 0}
+.secfold>summary h2{margin:0}
+.cards.creative{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px}
+.cards.creative>.card:last-child{grid-column:1/-1;justify-self:center;width:min(100%,420px);text-align:center}
+@media(max-width:860px){.breadth.folds{grid-template-columns:minmax(0,1fr)}.casefold>summary{grid-template-columns:minmax(0,1fr)}.casefold>summary .hl{grid-column:1;grid-row:auto}.foldrow summary{grid-template-columns:minmax(0,1fr);gap:2px}.foldrow ul{margin-left:0}}
+@media(max-width:600px){.cards.creative{grid-template-columns:minmax(0,1fr)}}
+
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+.tiles a{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:20px 22px;min-height:92px;transition:border-color .15s}
+.tiles a:hover{border-color:var(--plum)}
+.tiles b{font:400 20px/1.2 Spectral,Georgia,serif;color:var(--plum)}
+.tiles span{font-size:15px;color:var(--soft)}
+@media(max-width:860px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tiles{grid-template-columns:minmax(0,1fr)}}
+.foldrow .sumrow{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:18px 40px 18px 0}
+.foldrow .sumrow h3{margin:0 0 .15em}
+.foldrow.plain{border-top:1px solid var(--line)}
+.frbody{margin:0 0 18px calc(160px + 24px);font-size:16px}
+.frbody p{margin:0 0 .4em}
+.frbody ul{margin:0;padding-left:1.1em}
+.secintro{margin:4px 0 12px;color:var(--soft)}
+@media(max-width:860px){.foldrow .sumrow{grid-template-columns:minmax(0,1fr);gap:2px}.frbody{margin-left:0}}
+
+#p-home .intro{grid-template-columns:minmax(0,1fr)}
+#p-home .intro > div{max-width:820px}
+.namerow{display:flex;align-items:center;gap:clamp(18px,3vw,32px);margin-bottom:18px}
+.namerow img{width:150px;height:150px;flex:none;order:0;justify-self:auto}
+.namerow h1{margin:0;max-width:none}
+@media(max-width:860px){.namerow img{width:104px;height:104px}}
+
+*,*::before,*::after{border-radius:0 !important}
+img[alt^="Portrait"]{border-radius:50% !important}
+
+.note{font-size:19px;line-height:1.5;color:var(--ink);margin-top:18px}
+.note b{font-family:Spectral,Georgia,serif;font-weight:500;color:var(--plum)}
+
+.branchband{background:#fff;color:var(--ink)}
+.branchband h2,.branchband .inpractice h3{color:var(--plum)}
+.branchband .inpractice{margin-top:0}
+.branchband p{color:var(--soft)}
+.branchband .branch{border-top-color:var(--line)}
+.branchband .branch li{border-bottom-color:var(--line)}
+.branchband .branch b{color:var(--plum)}
+.branchband .branch span{color:var(--soft)}
+.branchband .branch .tp{color:#8e4f7e}
+.branchband p b{color:var(--ink)}
+
+.cards.creative>.card:last-child{grid-column:auto;justify-self:stretch;width:auto;text-align:left}
+
+/* ---- Option A ---- */
+.story h3{font-size:20px;color:var(--plum)}
+.fun{padding-left:1.1em;color:var(--soft);font-size:16px;margin:0 0 18px}
+.fun li{margin-bottom:4px}
+.branch .tp{display:block;font-style:normal;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--blush);margin-bottom:4px}
+body{font-size:17px;line-height:1.72}
+p{max-width:65ch}
+.band{padding-block:clamp(48px,7vw,88px)}
+.pagehead{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);padding-block:clamp(40px,5vw,64px) clamp(28px,3.5vw,40px)}
+.pagehead p{color:var(--soft);font-size:18px;max-width:60ch}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sagedk);margin-bottom:10px}
+.jump{margin-top:22px;font-size:15px;color:var(--soft)}
+.jump a{color:var(--plum);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.jump a:hover{border-color:var(--plum)}
+.jump span{margin:0 8px}
+
+.pagehead+.band{padding-top:clamp(36px,5vw,56px)}
+h2.sec{margin-top:clamp(56px,7vw,80px);padding-top:0;scroll-margin-top:80px}
+h2.sec:first-child{margin-top:0}
+h3.sub{font-size:17px;color:var(--sagedk);font-family:Karla,system-ui,sans-serif;font-weight:500;margin-bottom:4px}
+.card{border-radius:8px;padding:26px}
+.card p{font-size:16px;color:var(--soft)}
+.tl ul{font-size:16px}
+.tl li{padding:22px 0}
+.case{padding:40px 0}
+.case dl{font-size:16px}
+nav a{font-size:14.5px;padding:10px 12px}
+nav a.cta{background:var(--blush);color:#2a1724;border-radius:6px;min-height:0;height:36px;align-self:center;padding:6px 18px;margin-left:12px;font-weight:500;text-decoration:none}
+nav a.cta[aria-current=page]{text-decoration:none;color:#2a1724}
+.menu{display:none;margin-left:auto;background:none;border:1px solid #6b4a62;color:#f3e9e6;border-radius:6px;padding:8px 14px;font:500 14px Karla,system-ui,sans-serif;min-height:40px}
+@media(max-width:860px){
+ .menu{display:block}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--deep);flex-direction:column;padding:8px max(5vw,16px) 18px;margin:0;border-top:1px solid #4a3043}
+ nav.open{display:flex}
+ nav a{padding:12px 0;font-size:16px}
+ nav a.cta{margin:10px 0 0;justify-content:center}
+ header .wrap{position:relative}
+}
+
+/* ---- Light variant ---- */
+:root,:root[data-theme]{color-scheme:light;--bg:#f8f5f1;--panel:#f1eae6;--ink:#2b1726;--soft:#5e4b58;--plum:#5a2d50;--accent:#8e4f7e;--sagedk:#6a5a65;--line:#e2d7d6;--deep:#2b1726;--blush:#e7b9a6}
+header{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+nav a{color:#5e4b58}nav a:hover{color:var(--plum)}
+nav a[aria-current=page]{color:var(--plum);text-decoration-color:var(--accent)}
+.brand i{color:var(--accent)}
+nav a.cta,nav a.cta[aria-current=page]{background:var(--plum);color:#fff}
+.menu{border-color:var(--line);color:var(--ink)}
+@media(max-width:860px){nav{background:var(--bg);border-top:1px solid var(--line)}}
+#p-home > .dark.band:first-child{background:var(--bg);color:var(--ink)}
+#p-home > .dark.band:first-child p{color:var(--soft)}
+#p-home .intro h1{color:var(--plum)}
+#p-home .intro .roles{color:var(--accent);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+#p-home .motto{color:var(--plum);font-size:22px}
+#p-home .motto em{color:var(--accent)}
+.btn{background:var(--plum);color:#fff}
+.btn.ghost{background:transparent;color:var(--plum);border-color:var(--plum)}
+.eyebrow{color:var(--accent)}
+.pagehead h1{color:var(--plum)}
+.dark{background:var(--deep);color:#f3e9e6}
+.dark h2,.dark h3{color:#fff}
+.dark p,.dark span{color:#ddcdd5}
+.dark b,.dark .tp{color:var(--blush)}
+.dark .btn{background:var(--blush);color:#2a1724}
+.dark .btn.ghost{background:transparent;color:#f3e9e6;border-color:#f3e9e6}
+.ai .linelist,.ai .linelist li{border-color:rgba(255,255,255,.16)}
+.tiles a:hover{border-color:var(--accent)}
+/* section title blocks */
+h2.sec,.secfold>summary{background:#efe4ea;border:0;border-radius:0;padding:14px 48px 14px 20px}
+h2.sec{color:var(--plum)}
+.secfold{border-top:0}
+.secfold>summary h2{color:var(--plum)}
+.secfold>summary::after{right:18px}
+h3.sub{display:inline-block;background:#f3eaee;color:var(--plum);border-radius:0;padding:6px 12px}
+footer{background:var(--deep);color:#cdb9c3}
+#p-home > .dark.band:first-child .btn{background:var(--plum);color:#fff;border:0}
+#p-home > .dark.band:first-child .btn.ghost{background:transparent;color:var(--plum);border:1px solid var(--plum)}
+
+/* ---- photo mockup ---- */
+.pp{margin:0;position:relative;background:linear-gradient(160deg,#eadfe4,#ddd0d6);display:flex;align-items:flex-end;aspect-ratio:4/3;overflow:hidden}
+.pp::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.18) 0 1px,transparent 1px 14px)}
+.pp figcaption{position:relative;margin:12px;background:rgba(248,245,241,.94);padding:8px 12px;font-size:13px;line-height:1.4;color:var(--soft);max-width:88%}
+.pp figcaption b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8e4f7e;font-weight:600;margin-bottom:2px}
+.pp.portrait{aspect-ratio:4/5}.pp.wide{aspect-ratio:16/7}.pp.sq{aspect-ratio:1}
+#p-home .intro{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center}
+#p-home .intro > div{max-width:none}
+.lenses.story > div > .pp{margin-bottom:16px}
+.aboutgallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;margin-top:8px}
+.case > div:first-child .pp{position:sticky;top:90px}
+.photorow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 22px}
+.photorow.two{grid-template-columns:1.5fr 1fr}
+.cards.creative .card{display:flex;flex-direction:column}
+.cards.creative .card .ph{display:none}
+.cards.creative .card .pp{order:-1;margin:-26px -26px 18px}
+/* restrained sizes (Ila: no huge photos) */
+.pp figcaption{margin:8px;padding:5px 9px;font-size:11.5px}
+.pp figcaption b{font-size:10px}
+#p-home .intro{grid-template-columns:minmax(0,1fr) 300px;gap:clamp(32px,6vw,80px)}
+#p-home .intro .pp{width:300px;aspect-ratio:4/5;justify-self:end}
+.lenses.story > div > .pp{aspect-ratio:16/9;max-width:300px}
+.aboutgallery{grid-template-columns:repeat(3,minmax(0,220px));gap:12px}
+.aboutgallery .pp,.aboutgallery .pp.portrait{aspect-ratio:4/3}
+.case > div:first-child .pp,.case > div:first-child .pp.portrait{aspect-ratio:4/3;max-width:260px;position:static}
+.photorow,.photorow.two{grid-template-columns:repeat(3,minmax(0,200px));gap:12px}
+.photorow .pp,.photorow .pp.wide{aspect-ratio:3/2}
+.cards.creative .card .pp{aspect-ratio:16/9}
+@media(max-width:860px){#p-home .intro{grid-template-columns:minmax(0,1fr)}#p-home .intro .pp{width:min(100%,260px);justify-self:start}.aboutgallery,.photorow,.photorow.two{grid-template-columns:minmax(0,1fr)}.case > div:first-child .pp{position:static}}
+
+/* ---- carousel mockup ---- */
+.car{position:relative;margin:8px 0 24px}
+.car .track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:2px}
+.car .track::-webkit-scrollbar{display:none}
+.car .track>*{flex:0 0 auto;scroll-snap-align:start}
+.car.photos .track>.pp{width:260px;aspect-ratio:3/2}
+.carnav{display:flex;align-items:center;gap:12px;margin-top:10px}
+.carnav button{width:34px;height:34px;border:1px solid var(--line);background:var(--bg);color:var(--plum);font-size:16px;cursor:pointer;display:grid;place-items:center}
+.carnav button:hover{border-color:var(--plum)}
+.carnav button:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:6px}
+.dots i{width:7px;height:7px;background:var(--line);display:block}
+.dots i.on{background:var(--plum)}
+/* creative card mini-carousel */
+.cards.creative .card .car{order:-1;margin:-26px -26px 18px}
+.cards.creative .card .car .track{gap:0}
+.cards.creative .card .car .track>.pp{width:100%;aspect-ratio:16/9;margin:0;order:0}
+.cards.creative .card .carnav{position:absolute;left:0;right:0;bottom:10px;justify-content:center;margin:0;pointer-events:none}
+.cards.creative .card .carnav button{pointer-events:auto;width:28px;height:28px;background:rgba(248,245,241,.92);font-size:13px}
+.cards.creative .card .car .pp figcaption{margin-bottom:46px}
+.cards.creative .card .dots i{background:rgba(255,255,255,.7)}.cards.creative .card .dots i.on{background:var(--plum)}
+/* career phase flashcards */
+.phases.flash{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 6px}
+.phases.flash::-webkit-scrollbar{display:none}
+.fc{flex:1 0 180px;min-height:190px;scroll-snap-align:start;perspective:900px;background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;color:inherit}
+.fc .in{position:relative;display:block;width:100%;height:100%;min-height:190px;transition:transform .5s;transform-style:preserve-3d}
+.fc[aria-pressed=true] .in{transform:rotateY(180deg)}
+.fc .face{position:absolute;inset:0;backface-visibility:hidden;padding:18px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.fc .front{background:#efe4ea}
+.fc .front .n{font-size:12px;letter-spacing:.14em;color:#8e4f7e;font-weight:600}
+.fc .front b{font:400 22px/1.2 Spectral,Georgia,serif;color:var(--plum);margin-top:auto}
+.fc .front span{font-size:14px;color:var(--soft);margin-top:4px}
+.fc .front em{font-style:normal;font-size:12px;color:#8e4f7e;margin-top:12px}
+.fc .back{background:var(--deep);color:#f3e9e6;transform:rotateY(180deg);font-size:15px;line-height:1.55}
+.fc .back b{font:400 18px/1.2 Spectral,Georgia,serif;color:var(--blush);margin-bottom:8px}
+.fc .back span{color:#ddcdd5}
+.fc:focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+.flashhint{font-size:14px;color:var(--soft);margin:-2px 0 12px}
+@media(max-width:860px){.fc{flex:0 0 72%}.phases.flash{grid-template-columns:none}}
+@media(prefers-reduced-motion:reduce){.fc .in,.car .track{transition:none;scroll-behavior:auto}}
+
+/* hero motto */
+.bigmotto{font:italic 400 clamp(30px,3.6vw,46px)/1.18 Spectral,Georgia,serif;color:var(--plum);margin:0;max-width:none;border-left:0}
+.bigmotto em{color:#8e4f7e}
+#p-home .intro{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+/* smaller About photos */
+.aboutgallery{grid-template-columns:repeat(3,minmax(0,170px));gap:10px}
+.aboutgallery .pp,.aboutgallery .pp.portrait{aspect-ratio:3/2}
+.aboutgallery+*{margin-top:0}
+/* tighter, even spacing */
+.band{padding-block:clamp(40px,5vw,64px)}
+.pagehead{padding-block:clamp(32px,4vw,48px) clamp(24px,3vw,32px)}
+.pagehead+.band{padding-top:clamp(24px,3vw,36px)}
+.secfold{margin-top:clamp(18px,2.5vw,28px)}
+.pagehead+.band .wrap>.secfold:first-child{margin-top:0}
+h2.sec{margin-top:clamp(36px,5vw,56px)}
+.car{margin:4px 0 18px}
+.secfold>.car{margin-top:16px}
+#p-home .intro{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+@media(max-width:860px){#p-home .intro{grid-template-columns:minmax(0,1fr)}.bigmotto{margin-top:8px}}
+@media(max-width:860px){.bigmotto{font-size:28px}}
+
+/* hero tightening */
+#p-home > .band:first-child{padding-top:clamp(28px,4vw,48px);padding-bottom:clamp(24px,3vw,36px)}
+#p-home .intro{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:clamp(32px,6vw,88px);row-gap:clamp(18px,2.4vw,28px);align-items:center}
+#p-home > .band:nth-child(2){padding-top:clamp(16px,2.2vw,28px)}
+#p-home .intro > .namerow{grid-column:1/-1;margin:0}
+#p-home .intro h1{white-space:nowrap}
+#p-home .intro .lead:last-of-type{margin-bottom:22px}
+.bigmotto{font-size:clamp(28px,3.2vw,42px);align-self:center}
+/* bigger titles */
+.band h2,h2.sec,.secfold>summary h2{font-size:clamp(30px,3vw,42px);line-height:1.15}
+.lenses h3{font-size:clamp(21px,1.9vw,25px);line-height:1.25}
+/* now + explore: more presence, less dead space */
+#p-home .band:has(.facts){padding-bottom:clamp(28px,3.5vw,44px)}
+.facts{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border-top:0;padding-top:0;margin-top:22px}
+.facts div{background:#efe4ea;padding:22px 22px 20px;font-size:15px;line-height:1.5;color:#4a3a45}
+.facts b{font:500 clamp(30px,2.8vw,38px)/1.1 Spectral,Georgia,serif;color:var(--plum);margin-bottom:8px}
+#p-home .band:has(.tiles){background:#5a2d50;padding-top:clamp(36px,4.5vw,56px);padding-bottom:clamp(40px,5vw,64px)}
+#p-home .band:has(.tiles) h2{color:#fff}
+.tiles{gap:14px}
+.tiles a{background:#fff;border:0;padding:22px 24px;position:relative;transition:background .15s}
+.tiles a::after{content:"→";position:absolute;right:22px;top:22px;font-size:20px;color:#8e4f7e;transition:transform .15s}
+.tiles b{font-size:clamp(21px,1.9vw,25px);padding-right:28px}
+.tiles span{color:#5e4b58}
+.tiles a:hover{background:#efe4ea}
+.tiles a:hover::after{transform:translateX(4px)}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* about: panel + pull quote */
+#p-about .grid2{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+#p-about .grid2 > div:last-child{background:#efe4ea;padding:clamp(24px,2.6vw,36px);position:sticky;top:96px}
+#p-about .grid2 .headshot{width:150px;height:150px;display:block;margin:0 0 6px}
+#p-about .grid2 > div:last-child h3{margin-top:20px !important;font-size:clamp(21px,1.9vw,25px)}
+#p-about .fun{margin:10px 0 0;padding-left:18px}
+#p-about .fun li{margin:6px 0;color:#4a3a45}
+#p-about .note{margin:22px 0 0;padding-top:18px;border-top:1px solid #d9c6d1}
+#p-about .grid2 > div:first-child p:last-child{font:italic 400 clamp(22px,2.1vw,28px)/1.35 Spectral,Georgia,serif;color:var(--plum);margin-top:30px}
+#p-about .grid2 + * , #p-about .band:has(.grid2){padding-bottom:clamp(28px,3.5vw,44px)}
+@media(max-width:860px){#p-about .grid2{grid-template-columns:minmax(0,1fr)}#p-about .grid2 > div:last-child{position:static;order:-1}}
+@media(max-width:860px){#p-home .intro{grid-template-columns:minmax(0,1fr)}#p-home .intro h1{white-space:normal}}
+
+.casefold.featured{background:#fff;border:1px solid var(--line);padding:0 clamp(18px,3vw,36px);margin-bottom:22px}
+.casefold.featured>summary h3{font-size:clamp(24px,2.4vw,30px)}
+.casefold.featured>summary .hl{font-size:clamp(18px,1.7vw,20px);color:var(--sagedk)}
+
+.aboutgallery{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.aboutgallery .pp,.aboutgallery .pp.portrait{aspect-ratio:4/3!important}
+@media (max-width:700px){.aboutgallery{grid-template-columns:minmax(0,1fr)!important}}
+
+.creative .card .vid{order:-1;margin:-26px -26px 18px}
+.case.noimg{grid-template-columns:minmax(0,1fr)!important}
+.case.noimg dl{max-width:760px}
+.vid{position:relative;aspect-ratio:16/9;margin-top:16px;background:#2b1a26}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.statsband{padding-block:clamp(20px,2.6vw,32px)!important;border-bottom:1px solid var(--line)}
+.statsband .facts{margin:0}
+.pillars{margin-top:26px}
+.pillars>div{border-top:2px solid var(--plum);padding-top:18px}
+.pillars h3{font-size:clamp(21px,1.9vw,25px)}
+.plink{margin:14px 0 0;font-size:15px}
+
+.car.photos .track{gap:14px!important}
+.car.photos .track>.pp{width:calc((100% - 28px)/3)!important;flex:0 0 auto}
+@media (max-width:700px){.car.photos .track>.pp{width:82%!important}}
+
+.tl.nodate li{grid-template-columns:minmax(0,1fr)!important}
+.tl.nodate li>.when{display:none}
+
+.pp.has{position:relative!important;background:#eee}
+.pp.has::before,.pp.has::after{display:none!important;content:none!important;background:none!important}
+.pp.has img{position:absolute;inset:0;z-index:2;width:100%;height:100%;display:block}
+.pp.has.fitc{background:#1d1030}
+.pp.has.fitw{background:#fff;border:1px solid var(--line)}
+.carnav{position:relative;z-index:5}
+.creative .card .carnav{position:absolute;z-index:5}
+
+.vidposter{display:block;width:100%;padding:0;border:0;cursor:pointer;overflow:hidden}
+.vidposter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vidposter .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(74,36,64,.88)}
+.vidposter .play::after{content:'';position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}
+.vidposter:hover .play{background:#4a2440}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#home">ila<i>×</i>lama</a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"></nav></div></header>
+
+<main>
+<!-- HOME -->
+<section class="page" id="p-home">
+ <div class="dark band"><div class="wrap intro">
+  <div class="namerow"><img src="../assets/headshot.JPG" alt="Portrait of Ila Lama"><h1>Hello, I'm Ila Lama.</h1></div>
+  <div>
+   <div class="roles">AI adoption · Program leadership · Product strategy</div>
+   <p class="lead">I help people and organizations go from trying new technology to confidently producing with it.</p>
+   <p class="lead">Across startups, enterprise and community work, I take something new or stuck, make it make sense to people, and see it through. I've co-founded a business, led company-wide technology change across 150+ properties, and shaped products, go-to-market and programs from idea to launch. I'm also a storyteller at heart, and that's how I lead change: I ask why until the structure is clear, then turn it into a story people can feel and act on.</p>
+   <a class="btn" href="#projects">View case studies</a><a class="btn ghost" href="#contact">Contact</a>
+  </div>
+  <p class="bigmotto">Build with technology.<br>Honor what makes us <em>human.</em></p>
+ </div></div>
+ <div class="band statsband"><div class="wrap"><div class="facts">
+   <div><b>750+</b>staff covered by the AI policy rollout</div>
+   <div><b>17 years</b>of mentoring students</div>
+   <div><b>$280K+</b>a year in estimated savings from three projects alone</div>
+   <div><b>80+</b>restaurant clients in year one as a co-founder</div>
+  </div></div>
+ </div>
+ <div class="band"><div class="wrap">
+  <h2>What I Do</h2>
+  <p>I lead technology change, shape products and go-to-market, and build programs that bring people in.</p>
+  <div class="lenses pillars">
+   <div><h3>Lead technology change</h3><p>Policy, adoption and rollouts that stick, from bringing AI in safely to reviving stalled projects and seeing them through.</p><p class="plink"><a class="link" href="#projects">Leading the First AI Policy and Copilot Rollout to 750+ Staff <span aria-hidden="true">→</span></a></p></div>
+   <div><h3>Shape products and GTM</h3><p>Product testing, positioning, pricing and launch plans, plus a business I helped build from scratch.</p><p class="plink"><a class="link" href="#projects">Selling Out the Launch of CollideB3 <span aria-hidden="true">→</span></a></p></div>
+   <div><h3>Build programs and people</h3><p>Hackathons, mentorship programs and coaching that help people build with confidence.</p><p class="plink"><a class="link" href="#projects">Directing an AI Hackathon Cruise for 100+ Builders <span aria-hidden="true">→</span></a></p></div>
+  </div>
+ </div></div>
+ 
+ <div class="band" style="background:var(--panel);border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>If you're building something and this work resonates, I'd welcome a conversation. I'm open to roles in product, programs and AI strategy, and to speaking and workshop invitations.</p>
+  <a class="btn" href="#contact">Get in touch</a>
+ </div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="p-about">
+ <div class="pagehead band"><div class="wrap"><div class="eyebrow">About</div><h1>Hi again.</h1><p>Here's the story behind the résumé.</p></div></div>
+ <div class="band"><div class="wrap grid2">
+  <div>
+   <p>I'm a Nepali American who grew up in Somerville, Massachusetts. My career hasn't been a straight line, and that's been the most fulfilling part of it. I've always worked where technology, equity and community meet, making sure new tools reach and work for the people they're meant to serve.</p>
+   <p>When AI tools started showing up at work before anyone had rules for them, I helped write the rules. Then I spent just as much time making sure people felt confident and supported using them.</p>
+   <p>Outside work, I'm usually creating. I've been behind a camera for more than a decade, telling visual stories through my documentary photography, and I love to write and perform. I'm always learning, and one of my favorite things to learn about is growth: digital strategy, and how to turn art and hobbies into brands and products that can grow. I get to try it on my own creative work and help other creatives do the same.</p>
+   <p>What I care about most: helping people gain the tools, confidence and voice to own every room they walk into.</p>
+  </div>
+  <div>
+   <img class="headshot" src="../assets/headshot.JPG" alt="Portrait of Ila Lama">
+   <p class="note"><b>What I value:</b> warmth, growth and boundaries.</p>
+  </div>
+ </div></div>
+ <div class="band" style="padding-top:0"><div class="wrap">
+  <h2>A few things to know about me</h2>
+  <div class="lenses story">
+   <div><figure class="pp "><figcaption><b>Hospitality</b>Early days serving, or a warm photo of you with people.</figcaption></figure><h3>I started in hospitality.</h3><p>I walked into a bakery-cafe one summer day and landed my first job at fifteen. Serving tables taught me more about customer experience than any textbook: people remember how you made them feel, and whether you got their order right.</p></div>
+   <div><figure class="pp "><figcaption><b>Translating</b>You presenting to a mixed room, or working with a team.</figcaption></figure><h3>I translate.</h3><p>Between leaders and frontline teams, and between tech and everyone else.<br>Plain English is my favorite programming language.</p></div>
+   <div><figure class="pp "><figcaption><b>Making</b>One of your own photographs, or you performing.</figcaption></figure><h3>I make things.</h3><p>I'm a lifelong performer in song and cultural dance, I co-host a podcast, and I was the female lead in a Nepali music video with 41M+ views.</p></div>
+  </div>
+ </div></div>
+ 
+ 
+ <div class="band" style="background:var(--panel);border-block:1px solid var(--line)"><div class="wrap">
+  <h2 class="big">How it all connects</h2> <p>Every role I’ve had has been some version of the same work: understand what people need, then make change easy to say yes to. I work this way because new tools and processes only stick when people understand them and feel supported through the change. So I build the standard where there isn’t one, and I bring executives, frontline teams and Legal to a decision all of them can stand behind.</p> </div></div>
+ <div class="band dark"><div class="wrap">
+  <h2 class="big">How I think: The Branching</h2>
+  <p>The Branching is how I plan a transformation. It turns one big question, like how we bring AI into this organization, into tested options people can trust, and revisits them on a schedule so that past lessons become guardrails.</p>
+  <ol class="branch">
+   <li><b>1. Start with context</b><span>How work gets done today, who it touches, and what past rollouts or incidents cost.</span></li>
+   <li><b>2. Hold multiple perspectives</b><span>Leadership, frontline teams, IT, Legal and Risk, and customers each experience the change differently.</span></li>
+   <li><b>3. Play out a scenario for each</b><span>What adoption, risk and workload look like from each seat.</span></li>
+   <li><b>4. Branch into options</b><span>Two options per scenario (pilot, scale, adjust or pause), stopping as soon as the decision is clear.</span></li>
+   <li><b>5. Revisit on a schedule</b><span>Regular reviews, pruning what isn't working, and turning incidents into guardrails.</span></li>
+  </ol>
+ </div></div>
+ <div class="band branchband"><div class="wrap">
+  <figure class="branch-viz" aria-label="Diagram of The Branching: one context opens into many perspectives, each perspective plays out as a scenario, each scenario branches into options A and B, and the tree is reviewed weekly and pruned, with past harm becoming guardrails."><svg viewBox="0 0 980 480" role="img" font-family="Karla, system-ui, sans-serif"><text x="10" y="55" font-size="12.5" letter-spacing="1.6" font-weight="600" fill="#4a2440">1  CONTEXT</text><text x="10" y="155" font-size="12.5" letter-spacing="1.6" font-weight="600" fill="#4a2440">2  PERSPECTIVES</text><text x="10" y="255" font-size="12.5" letter-spacing="1.6" font-weight="600" fill="#4a2440">3  SCENARIOS</text><text x="10" y="355" font-size="12.5" letter-spacing="1.6" font-weight="600" fill="#4a2440">4  OPTIONS</text><path d="M590,74 V105 H330 V130" fill="none" stroke="#4a2440" stroke-width="1.4"/><path d="M590,74 V105 H590 V130" fill="none" stroke="#4a2440" stroke-width="1.4"/><path d="M590,74 V105 H850 V130" fill="none" stroke="#4a2440" stroke-width="1.4"/><path d="M330,170 V230" stroke="#4a2440" stroke-width="1.4"/><path d="M330,270 V300 H268 V330" fill="none" stroke="#4a2440" stroke-width="1.4"/><path d="M330,270 V300 H392 V330" fill="none" stroke="#b9a9b3" stroke-width="1.4" stroke-dasharray="3 4"/><path d="M590,170 V230" stroke="#4a2440" stroke-width="1.4"/><path d="M590,270 V300 H528 V330" fill="none" stroke="#b9a9b3" stroke-width="1.4" stroke-dasharray="3 4"/><path d="M590,270 V300 H652 V330" fill="none" stroke="#4a2440" stroke-width="1.4"/><path d="M850,170 V230" stroke="#4a2440" stroke-width="1.4"/><path d="M850,270 V300 H788 V330" fill="none" stroke="#4a2440" stroke-width="1.4"/><path d="M850,270 V300 H912 V330" fill="none" stroke="#b9a9b3" stroke-width="1.4" stroke-dasharray="3 4"/><rect x="505.0" y="26.0" width="170" height="48" fill="#4a2440"/><text x="590" y="56.65" text-anchor="middle" font-size="19" fill="#fff" font-weight="600">Context</text><rect x="250.0" y="130.0" width="160" height="40" fill="#efe4ea"/><text x="330" y="155.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">Perspective 1</text><rect x="270.0" y="230.0" width="120" height="40" fill="#efe4ea"/><text x="330" y="255.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">Scenario</text><rect x="246.0" y="330.0" width="44" height="40" fill="#efe4ea"/><text x="268" y="355.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">A</text><rect x="370.0" y="330.0" width="44" height="40" fill="#fff" stroke="#b9a9b3" stroke-width="1.2" stroke-dasharray="3 4"/><text x="392" y="355.6" text-anchor="middle" font-size="16" fill="#a8969f" font-weight="500">B</text><rect x="510.0" y="130.0" width="160" height="40" fill="#efe4ea"/><text x="590" y="155.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">Perspective 2</text><rect x="530.0" y="230.0" width="120" height="40" fill="#efe4ea"/><text x="590" y="255.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">Scenario</text><rect x="506.0" y="330.0" width="44" height="40" fill="#fff" stroke="#b9a9b3" stroke-width="1.2" stroke-dasharray="3 4"/><text x="528" y="355.6" text-anchor="middle" font-size="16" fill="#a8969f" font-weight="500">A</text><rect x="630.0" y="330.0" width="44" height="40" fill="#efe4ea"/><text x="652" y="355.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">B</text><rect x="770.0" y="130.0" width="160" height="40" fill="#efe4ea"/><text x="850" y="155.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">Perspective n</text><rect x="790.0" y="230.0" width="120" height="40" fill="#efe4ea"/><text x="850" y="255.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">Scenario</text><rect x="766.0" y="330.0" width="44" height="40" fill="#efe4ea"/><text x="788" y="355.6" text-anchor="middle" font-size="16" fill="#3b2a35" font-weight="500">A</text><rect x="890.0" y="330.0" width="44" height="40" fill="#fff" stroke="#b9a9b3" stroke-width="1.2" stroke-dasharray="3 4"/><text x="912" y="355.6" text-anchor="middle" font-size="16" fill="#a8969f" font-weight="500">B</text><path d="M960,350 H955 V50 H685" fill="none" stroke="#4a2440" stroke-width="1.2" stroke-dasharray="3 5"/><path d="M695,44 L685,50 L695,56" fill="none" stroke="#4a2440" stroke-width="1.4"/><text x="947" y="200.0" text-anchor="middle" font-size="12.5" letter-spacing="1.6" font-weight="600" fill="#4a2440" transform="rotate(-90 947 200.0)">5  REVIEW AND PRUNE</text><rect x="10" y="402" width="16" height="14" fill="#efe4ea"/><text x="34" y="414" font-size="13.5" fill="#3b2a35">Kept</text><rect x="90" y="402" width="16" height="14" fill="#fff" stroke="#b9a9b3" stroke-dasharray="3 3"/><text x="114" y="414" font-size="13.5" fill="#3b2a35">Pruned</text><text x="590" y="420" text-anchor="middle" font-size="15" fill="#7a6672">1 context → many perspectives → a scenario for each → options</text><text x="590" y="448" text-anchor="middle" font-size="14" fill="#4a2440" font-style="italic">Reviewed on a schedule: what no longer holds is pruned, and past harm becomes guardrails.</text></svg></figure>
+  <p style="margin-top:22px"><b>Where I use it:</b> product and partnership decisions, risk reviews, research design, and turning incidents into policy.</p>
+ </div></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="page" id="p-experience">
+ <div class="pagehead band"><div class="wrap"><div class="eyebrow">Experience</div><h1>Experience</h1><p>A career built across hospitality, entrepreneurship, enterprise transformation and product strategy.</p><div class="jump"><a href="#" data-jump="j-roles">Roles</a> <span aria-hidden="true">·</span> <a href="#" data-jump="j-certs">Education and certificates</a></div></div></div>
+ <div class="band"><div class="wrap">
+  
+  <h2 id="j-roles" class="sec">Roles</h2>
+  <ul class="tl" id="roles"></ul>
+  <h2 id="j-certs" class="sec">Education and certificates</h2>
+  <h3 class="sub">Education and honors</h3><ul class="tl nodate" id="edu"></ul>
+  <h3 class="sub" style="margin-top:36px">Certificates</h3><ul class="tl" id="certs"></ul>
+ </div></div>
+</section>
+
+<!-- PROJECTS -->
+<section class="page" id="p-projects">
+ <div class="pagehead band"><div class="wrap"><div class="eyebrow">Case studies</div><h1>Selected work</h1><p>Major projects across enterprise transformation, growth, programs and hackathons, each with what I did and the impact.</p><div class="jump"><a href="#" data-jump="j-featured">Featured</a> <span aria-hidden="true">·</span> <a href="#" data-jump="j-enterprise">Enterprise transformation</a> <span aria-hidden="true">·</span> <a href="#" data-jump="j-growth">Growth and go-to-market</a> <span aria-hidden="true">·</span> <a href="#" data-jump="j-community">Programs and hackathons</a></div></div></div>
+ <div class="band cases-band"><div class="wrap" id="cases"></div></div>
+</section>
+
+
+
+
+
+
+<!-- IDEAS -->
+<section class="page" id="p-ideas">
+ <div class="pagehead band"><div class="wrap"><div class="eyebrow">Thought leadership</div><h1>Writing, speaking and judging</h1><p>Practical guides on using technology and AI responsibly and well. Workshops, talks, panels and judging.</p><div class="jump"><a href="#" data-jump="j-writing">Writing</a> <span aria-hidden="true">·</span> <a href="#" data-jump="j-speaking">Speaking</a> <span aria-hidden="true">·</span> <a href="#" data-jump="j-judging">Judging</a></div></div></div>
+ <div class="band"><div class="wrap">
+  <details class="fold secfold" id="j-writing" open><summary><h2>Writing</h2></summary><ul class="tl" id="pubs"></ul></details>
+  <details class="fold secfold" id="j-speaking"><summary><h2>Speaking</h2></summary><p class="secintro">I teach AI literacy to educators, career advisors, students from undergrad through PhD, community groups and startups.</p><div class="car photos" role="region" aria-roledescription="carousel" aria-label="Speaking photos"><div class="track" tabindex="0"><figure class="pp"><figcaption><b>Speaking</b>On stage or on a panel.</figcaption></figure><figure class="pp"><figcaption><b>Classroom</b>Guest lecture or workshop.</figcaption></figure><figure class="pp"><figcaption><b>Workshop</b>Hands-on session.</figcaption></figure></div><div class="carnav"><button class="prev" aria-label="Previous">&#8592;</button><div class="dots"></div><button class="next" aria-label="Next">&#8594;</button></div></div><ul class="tl" id="talks"></ul></details>
+  <details class="fold secfold" id="j-judging"><summary><h2>Judging</h2></summary><div class="car photos" role="region" aria-roledescription="carousel" aria-label="Judging photos"><div class="track" tabindex="0"><figure class="pp"><figcaption><b>Judging</b>At the judges' table.</figcaption></figure><figure class="pp"><figcaption><b>Finalists</b>With a finalist team.</figcaption></figure><figure class="pp"><figcaption><b>Coaching</b>Mentoring a team.</figcaption></figure></div><div class="carnav"><button class="prev" aria-label="Previous">&#8592;</button><div class="dots"></div><button class="next" aria-label="Next">&#8594;</button></div></div><ul class="tl" id="judging"></ul></details>
+ </div></div>
+</section>
+<!-- COMMUNITY -->
+<section class="page" id="p-community">
+ <div class="pagehead band"><div class="wrap"><div class="eyebrow">Community</div><h1>Mentoring and philanthropy</h1><p>Seventeen years of helping students find their footing and their voice. Time and skills given to organizations that open doors.</p><div class="jump"><a href="#" data-jump="j-mentoring">Mentoring</a> <span aria-hidden="true">·</span> <a href="#" data-jump="j-give">Philanthropy</a></div></div></div>
+ <div class="band"><div class="wrap">
+  <details class="fold secfold" id="j-mentoring" open><summary><h2>Mentoring</h2></summary><div class="car photos" role="region" aria-roledescription="carousel" aria-label="Mentoring photos"><div class="track" tabindex="0"><figure class="pp"><figcaption><b>Mentoring</b>One-on-one.</figcaption></figure><figure class="pp"><figcaption><b>Students</b>With a group.</figcaption></figure><figure class="pp"><figcaption><b>Programs</b>A program session.</figcaption></figure></div><div class="carnav"><button class="prev" aria-label="Previous">&#8592;</button><div class="dots"></div><button class="next" aria-label="Next">&#8594;</button></div></div><ul class="tl" id="mentor"></ul></details>
+  <details class="fold secfold" id="j-give"><summary><h2>Philanthropy</h2></summary><div class="car photos" role="region" aria-roledescription="carousel" aria-label="Philanthropy photos"><div class="track" tabindex="0"><figure class="pp"><figcaption><b>Philanthropy</b>Volunteering in action.</figcaption></figure><figure class="pp"><figcaption><b>Grant work</b>With the nonprofit team.</figcaption></figure><figure class="pp"><figcaption><b>Rotary</b>A workshop or meeting.</figcaption></figure></div><div class="carnav"><button class="prev" aria-label="Previous">&#8592;</button><div class="dots"></div><button class="next" aria-label="Next">&#8594;</button></div></div><ul class="tl" id="give"></ul></details>
+ </div></div>
+</section>
+<!-- CREATIVE -->
+<section class="page" id="p-creative">
+ <div class="pagehead band"><div class="wrap"><div class="eyebrow">Creative</div><h1>Creative work</h1><p>Documenting, performance and creative projects: the work that shapes how I see and tell stories.</p></div></div>
+ <div class="band"><div class="wrap cards creative" id="quests"></div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact">
+ <div class="pagehead band"><div class="wrap"><div class="eyebrow">Contact</div><h1>Contact</h1><p>Open to product, program and AI strategy roles, and to speaking and workshop invitations.</p></div></div>
+ <div class="band"><div class="wrap grid2 contact">
+  <div>
+   <h2>Get in touch</h2>
+   <p><b>LinkedIn:</b> <a class="link" href="https://www.linkedin.com/in/ilalama/" target="_blank" rel="noopener">Connect with me on LinkedIn</a></p>
+   <p><b>The Experience Loop:</b> <a class="link" href="https://open.spotify.com/show/75a1BRXWw6X3frvUOS15eT" target="_blank" rel="noopener">Listen on Spotify</a></p>
+   <p><b>Based in:</b> Boston, Massachusetts</p>
+  </div>
+  <div>
+   <h2>Resume</h2>
+   <p>Resume available upon request.</p>
+  </div>
+ </div></div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>© 2026 Ila Lama · Boston, Massachusetts · <a href="https://www.linkedin.com/in/ilalama/" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a></span><span>Tech · Equity · Human Experience</span></div></footer>
+
+<script>
+{
+const pages=[["home","Home"],["about","About"],["experience","Experience"],["projects","Case studies"],["ideas","Thought leadership"],["community","Community"],["creative","Creative"],["contact","Contact"]];
+const alias={writing:"ideas",speaking:"ideas",mentoring:"community",philanthropy:"community",certificates:"experience","side-quests":"creative"};
+const nav=document.getElementById('nav');
+nav.innerHTML=pages.filter(p=>p[0]!='home').map(([id,l])=>`<a href="#${id}" data-id="${id}"${id=='contact'?' class="cta"':''}>${l}</a>`).join('');
+const menu=document.getElementById('menu');menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){e.preventDefault();const t=document.getElementById(j.dataset.jump);if(t.tagName=='DETAILS')t.open=true;t.scrollIntoView({behavior:'smooth'});}});
+
+// Links: paste a web address between the quotes. Empty ones are simply not linked.
+const LINKS={
+ "Responsible & Ethical AI Use: From Principles to Practice":"https://scholarworks.umb.edu/ai_pubs/45",
+ "AIW26S: Prompt Engineering":"https://scholarworks.umb.edu/ai_pubs/24",
+ "Vibe Coding: When Prompts Become Programs":"https://www.linkedin.com/pulse/vibe-coding-when-prompts-become-programs-the-ai-fantastic-team-egnoe/",
+ "Waado":"https://www.givewaado.org",
+ "TAP Inspire":"https://www.tapinspire.com/people",
+ "Rotary Club of Weymouth":"https://www.linkedin.com/feed/update/urn:li:activity:7397453025075957761/",
+ "WoC o'Clock":"https://www.youtube.com/watch?v=F7DHVigRRWQ",
+ "Through My Lens":"https://vsco.co/ocherfiggs/gallery",
+ "Hataarindai, Bataasindai":"https://www.youtube.com/watch?v=Ogr6ygCwRwc",
+ "Holistic Brand concept":"https://ilalama.github.io/Holistic-Brand/index.html",
+ "Ghostclick":"https://www.canva.com/design/DAHYqS8NHmM/stPMdDWn0NzDON5fbhiCiQ/view",
+ "Ocherfiggs":"https://vsco.co/ocherfiggs/gallery",
+ "The Experience Loop":"https://open.spotify.com/show/75a1BRXWw6X3frvUOS15eT",
+ "Coercive Power and Democratic Transition in the Post-Uprising Middle East and North Africa":"https://www.tandfonline.com/doi/abs/10.1080/13510347.2021.1897788"
+};
+const LK=(k,label)=>LINKS[k]?`<p style="margin:.6em 0 0"><a class="link" href="${LINKS[k]}" target="_blank" rel="noopener">${label} <span aria-hidden="true">↗</span></a></p>`:'';
+const fr=(w,t,o,body)=>body?`<li class="foldrow"><details class="fold"><summary><span class="when">${w}</span><span><h3>${t}</h3><span class="org">${o}</span></span></summary><div class="frbody">${body}</div></details></li>`:`<li class="foldrow plain"><div class="sumrow"><span class="when">${w}</span><span><h3>${t}</h3><span class="org">${o}</span></span></div></li>`;
+const ulb=r=>r[3]?'<ul>'+r[3].map(x=>`<li>${x}</li>`).join('')+'</ul>':'';
+const phases=[["Roots","Before 2016","Hospitality from 15, case competitions, mentoring begins"],["Foundation","2016 to 2021","Suffolk BSBA, storytelling and cultural advocacy"],["Business to AI","2021 to 2023","Packart co-founder, Mondo, first AI certificates"],["AI for impact","2023 to 2025","Enterprise AI governance, AI Fantastic Team"],["Product leadership","2025 to now","Product leadership, Hackathon Cruise, advisory board"]];
+
+
+
+const roles=[["Aug 2026 to now", "Product Manager, Product Strategy & Growth", "iStratify Technologies, Boston", ["Lead product strategy, testing and go-to-market across six products, from NFC cards and research intelligence to event and community platforms.", "Part of the team building a digital civic pathway for young people with Nigeria's National Institute for Legislative and Democratic Studies (NILDS).", "Co-host and co-write The Experience Loop. <a class=\"link\" href=\"#projects\">Case studies <span aria-hidden=\"true\">→</span></a>"]], ["Sep 2026 to now", "Marketing & Digital Strategy Consultant (part-time)", "Critical AI Solutions", ["Assess contracts, ROI and partner fit for a voice app and AI agents, and design AI literacy programs."]], ["Jan to Jun 2026", "Project Director and Co-host", "Hackathon Cruise: Escape AI, UMass Boston", ["Led a 12-person volunteer team to deliver an AI hackathon for 100+ builders. <a class=\"link\" href=\"#projects\">Case studies <span aria-hidden=\"true\">→</span></a>"]], ["Sep 2023 to May 2026", "IT Project Manager, Digital Transformation", "Beacon Communities, Boston", ["Only project manager on a young IT team, running 5 to 10 projects at once. Revived four stalled projects and built a hyper-care standard that stabilized rollouts 50 to 60% faster.", "Led the push for and shaped the company's first AI policy, rolled out to 750+ staff. About $280K a year in estimated savings from three projects alone. <a class=\"link\" href=\"#projects\">Case studies <span aria-hidden=\"true\">→</span></a>", "Also managed Yardi upgrade testing, lease standardization planning, a document management pilot and a legal software selection."]], ["May to Dec 2025", "Program Director and Co-founder", "AI Fantastic Team, UMass Boston", ["Built and led a seven-month mentorship program that coached a graduate team to first place and $5K. <a class=\"link\" href=\"#projects\">Case studies <span aria-hidden=\"true\">→</span></a>"]], ["Dec 2022 to Jun 2023", "Account Manager", "Mondo, Boston", ["Managed 10+ accounts with VP and C-suite clients and opened two new accounts."]], ["May 2021 to Apr 2023", "Co-Founder", "Packart Inc., Boston", ["Launched the U.S. branch of a sustainable packaging company: 80+ restaurant clients in year one. <a class=\"link\" href=\"#projects\">Case studies <span aria-hidden=\"true\">→</span></a>"]], ["2020 to 2023", "Freelance Editor", "Political science research", ["Edited published work on coercive power and democratic transitions."]], ["May to Aug 2020", "Product Marketing & Business Development Intern", "Sensory Revolution (remote)", ["Supported product marketing, market research and go-to-market, and launched an Etsy storefront."]], ["From age 15", "Senior Server", "Boston and Cambridge restaurants, including Fuji at Ink Block and Bartaco Seaport", ["Handled 50+ transactions a shift and trained new servers."]]];
+
+const li=r=>`<li><div class="when">${r[0]}</div><div><h3>${r[1]}</h3><div class="org">${r[2]}</div>${r[3]?'<ul style="margin:0;padding-left:1.1em">'+r[3].map(x=>`<li>${x}</li>`).join('')+'</ul>':''}</div></li>`;
+document.getElementById('roles').innerHTML=roles.map(r=>`<li class="foldrow"><details class="fold"><summary><span class="when">${r[0]}</span><span><h3>${r[1]}</h3><span class="org">${r[2]}</span></span></summary>${r[3]?'<ul>'+r[3].map(x=>`<li>${x}</li>`).join('')+'</ul>':''}</details></li>`).join('');
+
+const caseGroups=[["j-enterprise","Enterprise transformation"],["j-growth","Growth and go-to-market"],["j-community","Programs and hackathons"]];
+const cases=[["j-enterprise", "Leading the First AI Policy and Copilot Rollout to 750+ Staff", "Bringing AI in safely at a company with 150+ properties", "AI governance · Adoption", "After three incidents with outside AI note takers and unapproved tools on sensitive data, the company had no policy in place. Resident data and recording consent were at risk.", "IT Project Manager, Digital Transformation", "Flagged the risk to Legal and Risk Management and recommended a cross-functional AI governing body. Drafted the Acceptable AI Use Policy with Legal and set up an IT and CIO approval path for new tools. Rolled out Microsoft Copilot with 3 all-hands, 5+ executive briefings, office hours, role-based quick guides and one-on-one support. Turned usage reports into license and access recommendations. Co-built a Teams knowledge-base agent and its guardrails with the Director of Business Intelligence.", "AI policy rolled out to 750+ staff. 456 active Copilot users within six months. Fewer incidents and a clear path for approved use.", "", 1], ["j-enterprise", "Reviving Digital Recertification and Taking It to 150+ Properties", "Moving resident recertifications from paper to a portal", "Compliance · Resident experience", "Annual affordable housing recertifications ran on paper across 150+ properties, causing errors and delays. Many residents, including older residents, had no computer or scanner at home.", "Project manager across corporate departments and property management", "Re-kicked off a project that had stalled several times. Ran a 35-person working group and tracked every risk, issue and decision. Led user acceptance testing with 60 testers, including bilingual testers. Co-wrote the budget for resident laptops, scanners and signature pads so residents could complete recertifications privately. Wrote the resident guide and ran the training: webinars, three days on-site, train-the-trainer sessions and resident workshops.", "Launched at the largest property, then expanded to all 150+. Fewer recertification errors and more on-time completions, tracked through weekly KPI reporting.", "", 0], ["j-enterprise", "Reviving a Stalled CRM and Cutting Its Cost in Half", "Giving marketing and leasing one clear view of every lead", "MarTech · Adoption", "Leasing teams tracked prospects in a system being retired, with little insight into which ad sources produced leases.", "Project manager, working with department heads and VPs across Marketing, Property Management, Compliance and Learning and Development", "Revived a dropped project. Set success measures up front: lead tracking, ad source data and lead-to-lease conversion. Mapped the resident journey. Decided user roles and access with stakeholders, which our tech team configured. Ran a pilot, then set the policies and meeting cadence that standardized the process. Supported go-live with 9 drop-in sessions, 4 trainings and two weeks of daily standups, and kept open risks visible.", "Company-wide three weeks after the pilot. Annual cost dropped from $95K to $47K, about $48K a year saved, and the company moved off an unsupported platform before its contract ended.", "", 1], ["j-enterprise", "Moving to Cloud Phones and Saving About $37K a Year", "Replacing physical lines and hardware with one cloud system", "Operations · Cost", "Properties ran on analog lines, on-site hardware and a separate fax service. It was costly and hard to support.", "Project manager", "Restarted a stalled project. Audited usage site by site with property managers, IT, support and finance to build the cost case and secure budget. Worked with the vendor's project manager on the design. Piloted at a small set of properties, then rolled out in two-week sprints over about four months. Helped build out the call trees with our infrastructure team and coordinated call routing with the leasing CRM. Wrote user guides and FAQs and ran training. Moved fax and scan-to-email onto the same system.", "One cloud phone system in about four months. 601 legacy extensions retired and 539 rebuilt. About $28K to $30K a year saved on phones and about $9K more on fax.", "", 0], ["j-enterprise", "Cutting Property Screen Costs by More Than 90%", "At least $195K a year saved across 35 properties", "Operations · Cost", "Resident announcement screens cost $500 per screen each month.", "Project manager", "Piloted a simpler signage tool at one property. Gave every property a cost comparison and a step-by-step switch plan. Managed the budget and coordinated the install vendors.", "35 properties joined. Cost fell from $500 to $35 per screen a month after a $150 setup, at least $195K a year saved.", "", 0], ["j-enterprise", "Taking Vendor Intake from Paper to Company-Wide QR Codes", "One digital form in place of paper at every property", "Operations · Maintenance", "Vendors filled out paper forms after each service, handled differently at each property, with no real-time view of completed work.", "Project manager", "Digitized the paper process into a Microsoft Form that vendors reach by QR code. Built the form, the tracking and QR signs in English, Spanish and Portuguese, plus vendor info sheets. Piloted at 3 properties. Before expanding, set vendor requirements and a filter-and-validate step.", "Grew from a 3-property pilot to company-wide use by maintenance teams, with real-time tracking in place of paper.", "", 0], ["j-enterprise", "Relaunching the Company Intranet with an AI Knowledge Agent", "One searchable home for company information", "Internal communications · Knowledge", "The old intranet page was sparse. Employees searched a separate help directory, and current information was hard to find across nine departments.", "Project management support and AI agent subject-matter expert", "Helped restart a project that had stalled more than once. Gathered and wrote requirements with every department and validated content. Worked with the vendor's technical team, coordinated demos and helped build the first site map. Drove AI literacy and responsible-AI education, and co-built the AI knowledge agent and its guardrails with the Director of Business Intelligence. Documented every decision when a reorganization paused the work.", "Went live company-wide after a pilot, with the help directory's content in one searchable home.", "", 0], ["j-enterprise", "Migrating Vendor Insurance Compliance in Two Months", "A high-risk legal project, delivered short-staffed", "Legal · Risk", "The platform for tracking vendor certificates of insurance was being retired. Legal and Digital Transformation were three people short.", "Project manager", "Ran it as an emergency migration. Learned the product quickly, worked with the vendor's project manager and brought the right people together to set scope. Built a timeline that also laid groundwork for a Claims Management project. Kept everyone aligned through project profiles, check-ins and clear action items, then handed day-to-day ownership to the team.", "Live on time, within two months. Reduced legal and operational risk and gave the next project a head start.", "", 0], ["j-enterprise", "Building Property Dashboards Leaders Trust", "Shared definitions for collections, occupancy and recertifications", "Business intelligence", "Collections, occupancy and recertification numbers were pulled by hand, and teams defined them differently.", "Project manager, with the Director of Business Intelligence", "Started with shared definitions, agreed with Finance, Property Management, the CIO and the CEO. Then automated the data pulls. Ran working-group and advisory reviews before each report went live.", "Dashboards used by Property Management, community engagement and business intelligence, built on definitions leadership signed off on.", "", 0], ["j-growth", "Shipping 30+ Fixes Across Six Products Before Launch", "Testing every product the way a customer would", "Product", "A small team was building six products at once and needed customer-eye testing and clear decisions.", "Product Manager, Product Strategy and Growth", "Tested every product hands-on before launch and logged what was broken or confusing. Helped set features and permission levels. Turned feedback into changes: clearer pricing, faster and better-sourced research results, and new card design and profile options. Paused full demos to outside parties to protect the product's logic.", "30+ fixes shipped across six products, and every issue I raised went live. Advised declining 2 of 3 partner requests over conflict-of-interest or takeover risk.", "", 0], ["j-growth", "Selling Out the Launch of CollideB3", "A builders, buyers and backers event series", "Go-to-market · Community", "A new in-person series needed an audience and a repeatable way to reach one.", "Go-to-market strategy", "Designed a student ambassador outreach model, wrote outreach templates for four audiences and built partnerships with local organizations.", "The Fulshear launch sold out: 50 registered, 30+ attended. Partners included Waado, local churches, the Fulshear library and a digital transformation firm. The ambassador model became the template for other products.", "", 0], ["j-growth", "Co-Creating The Experience Loop", "A media series on the experience gap that shaped a product", "Content · Revenue path", "Companies often deliver one thing while customers experience another.", "Co-host and co-writer, with Voke Ogueh", "Co-wrote Volume 1, six episodes on what gets lost between people and organizations. Designed the path from episodes to the content and digital products we sell. Set the rule of sharing patterns publicly while protecting proprietary frameworks.", "Volume 1 published, with a growing line of products. Its thinking shaped Aura Tap, an NFC card and digital profile product.", "The Experience Loop", 0], ["j-growth", "Opening a U.S. Market with 80+ Restaurant Clients in Year One", "Co-founding the Boston branch of a sustainable packaging company", "Founder · Sales", "A sustainable packaging company wanted a U.S. foothold.", "Co-Founder", "Built the Boston branch from scratch with restaurants as the first market. Led sales and client relationships, set up supply chain, logistics and inventory, and owned legal and regulatory compliance.", "20+ B2B clients in three months and 80+ restaurant clients in year one, nearly all repeat customers ordering weekly or biweekly.", "", 0], ["j-community", "Directing an AI Hackathon Cruise for 100+ Builders", "The first university hackathon cruise, June 12, 2026", "Programs · Partnerships", "Students needed a welcoming, hands-on way into building with AI.", "Project Director and Co-host", "Built and led a 12-person volunteer team and ran much of the coordination. Designed the participant experience for first-time builders: a day at UMass Boston's Venture Development Center, ending with a harbor cruise. Worked with sponsors and partners including Lovable, the Paul English Applied AI Institute and UMass Boston.", "100+ builders from 10 universities and 10+ companies, 8 judges, and the Boston Business Journal as a media partner.", "", 1], ["j-community", "Coaching a Graduate Team to First Place and $5K", "AI Fantastic Team and AutoFolio", "Programs · Coaching", "Graduate students had strong research but needed help pitching, telling their story and handling the business side.", "Program Director and Co-founder; mentor, product strategist and pitch coach for AutoFolio", "Built the curriculum on storytelling, strategic communication and professional skills. Ran 46 meetings over seven months, guided 6+ AI projects, workshops and talks, and brought the team to events at MIT, Salesforce and Venture Café. Shaped the strategy and pitch for AutoFolio, an AI tool that turns a short form into a ready-to-publish portfolio site using Google Gemini Flash. Owned branding and social media.", "First place and $5K at the AI Symposium and AI Applications Hackathon, Paul English AI Institute, UMass Boston. 30K+ organic views and 16K+ impressions.", "", 0], ["j-community", "Building a Browser Agent That Cut a 2-Minute Task to 5 Seconds", "Ghostclick, built at an agentic AI hackathon", "Agentic AI · Market strategy", "People repeat the same forms and clicks every day.", "Team member, market and competitive strategy", "Built with a six-person team. Ghostclick records a task once, replays it and corrects itself. I owned the target market and competitor analysis, positioning it against tools like Browserflow and UiPath.", "Demoed a job application filled in 5 seconds instead of about 2 minutes, roughly 24 times faster.", "Ghostclick", 0]];
+const caseHTML=(c,open)=>`<details class="fold casefold${open?' featured':''}"${open?' open':''}><summary><div class="num">${c[3]}</div><h3>${c[1]}</h3><p class="hl">${c[2]}</p></summary><article class="case${open?'':' noimg'}">${open?'<div><figure class="pp portrait"><figcaption><b>Case image</b>A process sketch, a blurred screenshot, or you with the team. One strong image per project.</figcaption></figure></div>':''}<div><dl><dt>Challenge</dt><dd>${c[4]}</dd><dt>My role</dt><dd>${c[5]}</dd><dt>What I did</dt><dd>${c[6]}</dd><dt>Impact</dt><dd>${c[7]}</dd></dl>${c[8]?LK(c[8],c[8]=='The Experience Loop'?'Listen on Spotify':'View'):''}</div></article></details>`;
+document.getElementById('cases').innerHTML='<h2 id="j-featured" class="sec">Featured</h2>'+cases.filter(c=>c[9]).map(c=>caseHTML(c,1)).join('')+caseGroups.map(([gid,gname])=>`<h2 id="${gid}" class="sec">${gname}</h2>`+cases.filter(c=>c[0]==gid&&!c[9]).map(c=>caseHTML(c,0)).join('')).join('');
+
+const pubs=[["Aug 21, 2026","Responsible & Ethical AI Use: From Principles to Practice","Paul English Applied AI Institute","Five principles (fairness, transparency, accountability, privacy, safety) and the Trust Cycle, my framework for responsible adoption: awareness and reflection, safe experimentation, feedback, then transformation."],["Mar 26, 2026","AIW26S: Prompt Engineering","Paul English Applied AI Institute","Setting goals, giving examples, adding constraints and refining prompts, so that AI supports human judgment rather than replacing it."],["Jul 30, 2025","Vibe Coding: When Prompts Become Programs","AI Fantastic Team","Why prompt clarity, not technical vocabulary, is what produces accurate AI-generated code."],["2021","Coercive Power and Democratic Transition in the Post-Uprising Middle East and North Africa","Democratization, Taylor & Francis","Credited by name for editorial assistance on this peer-reviewed journal article."]];
+document.getElementById('pubs').innerHTML=pubs.map(p=>fr(p[0],p[1],p[2],`<p>${p[3]}</p>${LINKS[p[1]]?LK(p[1],'Read'):''}`)).join('');
+
+const talks=[["Oct 2026","Judge, Dell × NVIDIA AI Hackathon","Hult International Business School",["Selected 8 finalists from 60+ teams."]],["Feb 2026","Guest speaker, AI Literacy and Practical Social Media Marketing","Fisher College, undergraduate marketing",["From marketing basics to using AI responsibly in a marketing career."]],["Nov 2025","Guest speaker, Principles of Marketing in Practice","Fisher College, undergraduate marketing",["Bridged the 4Ps of marketing with real-world practice."]],["Nov 2025","Guest speaker, Human-Centered AI and Ethical Innovation","Rotary Club of Weymouth Harbourside",["AI literacy, common misconceptions and values-driven innovation, with community leaders."]],["2026","Classroom session","Northeastern University",["15+ students published their work publicly on LinkedIn afterward."]],["2026","Prompt engineering workshop","UMass Boston"],["2026","Panelist, Product Beyond Software: Building Where There's No Playbook","Northeastern University, Product Conference 3.0",["Alongside speakers from Google, Fidelity, Audible and Adobe."]],["2026","AI panelist, How to Get Found When People Stop Googling","Bob Cargill's Marketing Roadshow",["Also served as the event's volunteer project advisor."]],["Jan to Feb 2026","Guest speaker, prototype reviewer and pitch coach","Northeastern University College of Professional Studies, Managing Innovation Projects (PJM6185)",["Industry panel, then prototype reviews and pitch coaching; 15+ students shared their projects on LinkedIn afterward."]],["2026","Judge and mentor, Protothon 8.0","Northeastern University, at Product Conference 3.0",["Mentored and judged student teams improving the student experience."]],["Oct 2026","Near-peer panelist, Your Insights Career, By Design","Insights Association North Atlantic Chapter, Boston University Questrom School of Business",["Near Peers Panel on agency and client-side insights careers."]],["Aug 2026","Workshop speaker, Responsible and Ethical AI Use","UMass Boston, career advisor professional development series (Paul English Applied AI Institute Student Advisory Council and ACES)",["Five principles for guiding AI use while keeping human judgment at the center."]]];
+talks.splice(0,talks.length,...[0,1,4,5,6,7,8,9,2,3,10,11].map(i=>talks[i]));
+(function(){var M={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};function k(d){var y=+(d.match(/(20\d\d)/)||[0,0])[1],m=d.match(/([A-Z][a-z]{2})[^A-Z]*$/);return y+(m&&M[m[1]]?M[m[1]]/100:0.015);}var t=talks.slice();talks.sort(function(a,b){return k(b[0])-k(a[0])||t.indexOf(a)-t.indexOf(b);});})();
+document.getElementById('talks').innerHTML=talks.filter(t=>!/^Judge/.test(t[1])&&t[1]!='Classroom session').map(r=>fr(r[0],r[1],r[2],ulb(r))).join('');document.getElementById('judging').innerHTML=talks.filter(t=>/^Judge/.test(t[1])).map(r=>fr(r[0],r[1],r[2],ulb(r))).join('');
+
+const mentor=[["Since 2009", "School volunteer", "Somerville Public Schools: Capuano Early Childhood Center and Albert F. Argenziano School, plus other schools 2009 to 2012"], ["2015", "Student teacher", "Phillips Brooks House Association, Harvard", ["Taught incoming refugee youth identity, cultural integration, poetry, SAT prep and leadership."]], ["Nov 2023 to now", "Alumni Mentor", "Suffolk University RAMP", ["Mentor undergraduate and graduate students, including how to use AI for research, resumes and intentional prompting."]], ["Nov 2023 to May 2025", "Community Mentor", "Somerville High School First-Gen Program", ["Guided a first-generation junior through college applications."]], ["May to Dec 2025", "Program Director", "AI Fantastic Team, UMass Boston", ["Built the curriculum and led a seven-month mentorship program for graduate students, with coaching on pitching, storytelling and the business side, and events at MIT, Salesforce and Venture Café."]]];
+mentor.splice(0,mentor.length,...[2,4,3,1,0].map(i=>mentor[i]));
+document.getElementById('mentor').innerHTML=mentor.map(li).join('');
+
+const give=[["Waado","Volunteer grant writer and strategic advisor","Fall 2026","Prepared grant applications requesting about $100,000, plus a U.S. launch proposal. Built the grant templates the team and its volunteers still use."],["TAP Inspire","Member of the Board of Advisors","Jul 2026 to now","Advise on expanding access to education for learners everywhere."],["Rotary Club of Weymouth","Volunteer","2025 to now","Helping with AI literacy and workshops."],["WoC o'Clock","Founder","Past project","Founded and ran a creative channel where young women of color shared stories and supported each other."]];
+document.getElementById('give').innerHTML=give.map(g=>`<li><div class="when">${g[2]}</div><div><h3>${g[0]}</h3><div class="org">${g[1]}</div><p style="margin:0;font-size:16px">${g[3]}</p>${LK(g[0],'Visit')}</div></li>`).join('');
+
+document.getElementById('certs').innerHTML=[["Feb 2026", "PMP exam prep bootcamp", "Anu Consulting · 35 contact hours"], ["Sep 2023", "Responsible AI: Applying AI Principles with Google Cloud", "Google Cloud Skills Boost"], ["Sep 2023", "Microsoft Azure AI Fundamentals: Get Started with Artificial Intelligence", "Microsoft"], ["Sep 2023", "Get Started with AI on Azure", "Microsoft"], ["Sep 2023", "Introduction to Azure OpenAI Service", "Microsoft"], ["Aug 2023", "Attribution Certification", "Provalytics"], ["Jun to Jul 2023", "Generative AI learning path (10 courses)", "Google Cloud Skills Boost · Generative AI, Generative AI Fundamentals, Large Language Models, Responsible AI, Image Generation, Encoder-Decoder Architecture, Attention Mechanism, Transformer Models and BERT, Image Captioning Models, Generative AI Studio"]].map(li).join('');
+document.getElementById('edu').innerHTML=[["2016 to 2021","BSBA, Entrepreneurship","Suffolk University Sawyer Business School · Dean's List"],["2012 to 2016","Somerville High School","High school activities: Women's Empowerment Club, choir, National Science and Art Honors"],["2015","John and Abigail Adams Scholarship","One of 82 in the class of 2016"],["2013","Leaders of Tomorrow National Case Competition","Bentley University · one of two rising sophomores selected; pitched to Fortune 500 executives"]].map(r=>li(['',r[1],r[2],r[3]])).join('');
+
+const quests=[["Through My Lens","2015 to now","My documentary photography series, built over more than a decade and shared on VSCO as @ocherfiggs. I shoot and curate every image."],["Hataarindai, Bataasindai","Music video, 2019","Sajjan Raj Vaidya's music video, a story about love in its many forms that opened new conversations about representation in Nepali media and has 41M+ views. I played the female lead."],["Holistic Brand concept","Jan to Feb 2026","A complete wellness brand and website for a fictional practitioner. I built it end to end through prompt engineering."],["Ghostclick","Hackathon, Oct 2026","A browser extension built at an agentic AI hackathon that learns a repetitive web task once and replays it for you, filling a job application about 24x faster. I owned the target market and competitor analysis."],["Spoken word, song and dance","Performance","A lifelong practice of spoken word, song and cultural dance. In high school I co-created Matter Speaks, a civic spoken word and performing arts series, performed an original piece, and sang soprano in choir from kindergarten through senior year."]];
+quests.splice(0,quests.length,...[0,3,2,1,4].map(i=>quests[i]));
+document.getElementById('quests').innerHTML=quests.filter(q=>q[0]!='Ghostclick').map(q=>`<div class="card"><div class="tag">${q[1]}</div><h3>${q[0]}</h3><p>${q[2]}</p>${LK(q[0],q[0]=='Through My Lens'?'View the gallery on VSCO':'View')}<div class="ph">Photo to come</div>${q[0]=='Hataarindai, Bataasindai'?'<button type="button" class="vid vidposter" data-yt="Ogr6ygCwRwc" aria-label="Play the Hataarindai, Bataasindai music video"><img src="assets/photos/music-video.jpg" alt=""><span class="play" aria-hidden="true"></span></button>':`<div class="car " role="region" aria-roledescription="carousel" aria-label="Project previews"><div class="track" tabindex="0"><figure class="pp"><figcaption><b>Preview 1</b>Your photo or a screen from this project.</figcaption></figure><figure class="pp"><figcaption><b>Preview 2</b>Your photo or a screen from this project.</figcaption></figure><figure class="pp"><figcaption><b>Preview 3</b>Your photo or a screen from this project.</figcaption></figure></div><div class="carnav"><button class="prev" aria-label="Previous">&#8592;</button><div class="dots"></div><button class="next" aria-label="Next">&#8594;</button></div></div>`}</div>`).join('');
+
+const show=()=>{let id=location.hash.slice(1);id=alias[id]||id;nav.classList.remove('open');menu.setAttribute('aria-expanded',false);if(!pages.some(p=>p[0]==id))id='home';
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id=='p-'+id));
+ nav.querySelectorAll('a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.id==id)&&a.setAttribute('aria-current','page'));
+ const cur=nav.querySelector('[aria-current]');if(cur)cur.scrollIntoView({block:'nearest',inline:'nearest'});
+ window.scrollTo(0,0);};
+window.addEventListener('hashchange',show);show();
+}
+</script>
+<script>
+(function(){
+ var minor=/^(a|an|and|as|at|but|by|for|from|in|into|nor|of|on|or|per|the|to|via|vs|with)$/i;
+ function cap(w){return w.replace(/^([("'“‘]*)([a-z])/,function(m,p,c){return p+c.toUpperCase();});}
+ function tc(s){
+  var parts=s.split(/(\s+)/),first=true,afterColon=false;
+  return parts.map(function(t){
+   if(/^\s+$/.test(t)||!t)return t;
+   var out=t;
+   if(/[A-Z]/.test(t.slice(1))&&/^[a-z]/.test(t)){out=t;} /* iStratify, eBay */
+   else if(first||afterColon||!minor.test(t.replace(/[^A-Za-z]/g,''))){out=t.split('-').map(function(q,i){return i>0&&minor.test(q)?q:cap(q);}).join('-');}
+   first=false;afterColon=/[:–—]$/.test(t);
+   return out;
+  }).join('');
+ }
+ var sel='h1,h2,h3,nav a,.tiles b,.jump a,.tabs button';
+ document.querySelectorAll(sel).forEach(function(el){
+  var txt=el.textContent.trim();
+  if(/[.!?]$/.test(txt))return;
+  var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,firstNode=true;
+  while((n=w.nextNode())){ if(n.parentElement.closest('.when,.org,.num,.tag'))continue; n.nodeValue=tc(n.nodeValue); }
+ });
+})();
+</script>
+<script>
+(function(){var S={"about-hospitality": ["#p-about .lenses.story > div > figure", 0, "50% 30%", "cover"], "about-making": ["#p-about .lenses.story > div > figure", 2, "50% 30%", "cover"], "about-translating": ["#p-about .lenses.story > div > figure", 1, "50% 50%", "cover"], "case-ai-policy": ["#cases .featured figure", 0, "50% 45%", "cover"], "case-crm": ["#cases .featured figure", 1, "50% 50%", "contain"], "case-hackathon-cruise": ["#cases .featured figure", 2, "50% 50%", "contain"], "holistic-1": ["#quests .card .car", 1, "50% 50%", "cover", 0], "holistic-2": ["#quests .card .car", 1, "50% 50%", "cover", 1], "holistic-3": ["#quests .card .car", 1, "50% 50%", "cover", 2], "judging-1": ["#j-judging .track > figure", 0, "50% 40%", "cover"], "judging-2": ["#j-judging .track > figure", 1, "50% 45%", "cover"], "judging-3": ["#j-judging .track > figure", 2, "50% 60%", "cover"], "lens-1": ["#quests .card .car", 0, "50% 38%", "cover", 0], "lens-2": ["#quests .card .car", 0, "50% 45%", "cover", 1], "lens-3": ["#quests .card .car", 0, "50% 58%", "cover", 2], "mentoring-1": ["#j-mentoring .track > figure", 0, "50% 45%", "cover"], "mentoring-2": ["#j-mentoring .track > figure", 1, "50% 45%", "cover"], "mentoring-3": ["#j-mentoring .track > figure", 2, "50% 50%", "cover"], "performance-1": ["#quests .card .car", 2, "50% 40%", "cover", 0], "performance-2": ["#quests .card .car", 2, "50% 50%", "cover", 1], "performance-3": ["#quests .card .car", 2, "50% 28%", "cover", 2], "philanthropy-1": ["#j-give .track > figure", 0, "50% 35%", "cover"], "philanthropy-2": ["#j-give .track > figure", 1, "50% 50%", "cover"], "philanthropy-3": ["#j-give .track > figure", 2, "50% 62%", "cover"], "speaking-1": ["#j-speaking .track > figure", 0, "62% 50%", "cover"], "speaking-2": ["#j-speaking .track > figure", 1, "50% 45%", "cover"], "speaking-3": ["#j-speaking .track > figure", 2, "85% 40%", "cover"]};
+Object.keys(S).forEach(function(k){var s=S[k],el;
+ if(s.length>4){var car=document.querySelectorAll(s[0])[s[1]];el=car&&car.querySelectorAll('.track > figure')[s[4]];}
+ else{el=document.querySelectorAll(s[0])[s[1]];}
+ if(!el)return;
+ el.innerHTML='<img src="assets/photos/'+k+'.jpg" alt="" loading="lazy" style="object-position:'+s[2]+';object-fit:'+s[3]+'">';
+ el.classList.add('has'); if(s[3]=='contain')el.classList.add(k=='case-crm'?'fitw':'fitc');
+});})();
+</script>
+<script>
+document.querySelectorAll('.car').forEach(function(c){
+ var t=c.querySelector('.track'),s=[].slice.call(t.children),d=c.querySelector('.dots'),p=c.querySelector('.prev'),n=c.querySelector('.next');
+ d.innerHTML=s.map(function(){return '<i></i>';}).join('');
+ var dots=[].slice.call(d.children);
+ function step(){return s[0].getBoundingClientRect().width+parseFloat(getComputedStyle(t).columnGap||0);}
+ function upd(){if(!t.clientWidth){p.disabled=false;n.disabled=false;return;}var k=Math.round(t.scrollLeft/step());dots.forEach(function(x,j){x.classList.toggle('on',j===k);});p.disabled=t.scrollLeft<4;n.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4;}
+ p.addEventListener('click',function(e){e.stopPropagation();t.scrollBy({left:-step()});});
+ n.addEventListener('click',function(e){e.stopPropagation();t.scrollBy({left:step()});});
+ t.addEventListener('scroll',function(){window.requestAnimationFrame(upd);});
+ t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){t.scrollBy({left:step()});}if(e.key==='ArrowLeft'){t.scrollBy({left:-step()});}});
+ setTimeout(upd,50);window.addEventListener('resize',upd);window.addEventListener('hashchange',function(){setTimeout(upd,60);});document.querySelectorAll('details').forEach(function(x){x.addEventListener('toggle',function(){setTimeout(upd,30);});});
+});
+</script>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('.vidposter');if(!b)return;var id=b.dataset.yt;
+ var framed=false;try{framed=window.self!==window.top;}catch(x){framed=true;}
+ if(framed||location.protocol=='file:'){window.open('https://www.youtube.com/watch?v='+id,'_blank','noopener');return;}
+ var d=document.createElement('div');d.className='vid';d.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="Hataarindai, Bataasindai music video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';b.replaceWith(d);});
+</script>
+</body>
+</html>
